@@ -43,6 +43,15 @@ Determines the DNS servers to forward name resolution requests to, if `USE_DOCKE
 
 Default Value: `8.8.8.8, 8.8.4.4, 2001:4860:4860::8888, 2001:4860:4860::8844` (Google Public DNS)
 
+### STARTUP_VERBOSITY
+
+Determines the verbosity of the *CloudyCube Container Startup System* (see [here](https://github.com/cloudycube/docker-base-supervisor) for details).
+
+- 0 => Only errors are logged.
+- 1 => Errors and warnings are logged.
+- 2 => Errors, warnings and notes are logged.
+- 3 => All messages are logged.
+
 ### USE_DOCKER_DNS
 
 Determines whether the built-in DNS server forwards name resolution requests to Docker's embedded DNS server.
