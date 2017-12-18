@@ -41,7 +41,7 @@ Default: `10.0.0.0/24`
 
 ### CLIENT_SUBNET_IPV6
 
-Determines the subnet from which IPv6 addresses are assigned to VPN clients. The subnet should be in the range of randomly assigned *Unique Local Adresses (ULA)* (fd::/8) and follow the blueprint of these ULAs: fd*xx xxxx xxxx yyyy zzzz zzzz zzzz zzzz*, where *x* is a random site id, *y* is a subnet id within the site and *z* is a hosts address within that subnet. This guarantees that the chosen subnet does not conflict with global addresses and makes it very unlikely to conflict with other subnets at your site.
+Determines the subnet from which IPv6 addresses are assigned to VPN clients. The subnet should be in the range of randomly assigned *Unique Local Adresses (ULA)* (fd::/8) and follow the blueprint of these ULAs: `fdxx xxxx xxxx yyyy zzzz zzzz zzzz zzzz`, where *x* is a random site id, *y* is a subnet id within the site and *z* is a hosts address within that subnet. This guarantees that the chosen subnet does not conflict with global addresses and makes it very unlikely to conflict with other subnets at your site.
 
 Default: `fd00:DEAD:BEEF::/112`
 
