@@ -8,7 +8,7 @@ docker run \
   --env CLIENT_SUBNET_IPV6="fd00:DEAD:BEEF::/112" \
   cloudycube/strongwan
 ```
-Please replace the FQDN via which the VPN server is reachable from the internet and the subnets from which client IP addresses are assigned. In the example above the VPN server will take `10.0.0.1` and `fc00:DEAD:BEEF::1` as its own internal address and assign IPv4 addresses from `10.0.0.2` to `10.0.0.254` and IPv6 addresses from `fc00:DEAD:BEEF::2` to `fc00:DEAD:BEEF::FF` to connecting VPN clients.
+Please replace the FQDN via which the VPN server is reachable from the internet and the subnets from which client IP addresses are assigned. In the example above the VPN server will take `10.0.0.1` and `fc00:DEAD:BEEF::1` as its own internal address and assign IPv4 addresses from `10.0.0.2` to `10.0.0.254` and IPv6 addresses from `fd00:DEAD:BEEF::2` to `fd00:DEAD:BEEF::FF` to connecting VPN clients.
 
 ## Environment Variables
 
