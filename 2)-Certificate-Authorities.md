@@ -13,9 +13,3 @@ The *server certificate* identifies the VPN server and allows VPN clients to che
 A *client certificate* identifies a VPN client and allows the VPN server to check the authenticity of the client. Only client's with a valid client certificate may create VPN tunnels.
 
 This container assists to establish a PKI in your environment, if you do not have it yet. The internal CA is the ideal fit, if you want to get the VPN server up and running as fast and easy as possible. Optionally the container can be configured to use an external CA. This approach is something for people that either have an already running PKI or simply want to take direct control of security related operations.
-
-### Internal Certificate Authority
-TODO
-
-### External Certificate Authority
-TODO
