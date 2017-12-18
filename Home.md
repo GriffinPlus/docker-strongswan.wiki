@@ -8,9 +8,9 @@ This image provides the following features:
   - Creates a self-signed server certificate for StrongSwan
   - Creates client certificates to authenticate VPN clients
 - Internal DNS forwarder provides name resolution services to VPN clients using...
-  - Docker's embedded DNS, so containers can be accessed by their name
-  - a set of configurable external DNS servers requests are forwarded to
-- Communication between VPN clients (optional)
-- Internet access over the VPN (optional)
+  - Docker's embedded DNS (containers can be accessed by their name)
+  - External DNS servers requests are forwarded to
+- Communication between VPN clients
+- Internet access over the VPN
   - IPv4: Masquerading
   - IPv6: Masquerading / Global Unicast Address (GUA)
