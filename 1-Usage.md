@@ -5,10 +5,10 @@ Although the container comes with a set of sensible default settings, it is reco
 docker run \
   --env VPN_HOSTNAMES="vpn.my-domain.com" \
   --env CLIENT_SUBNET_IPV4="10.0.0.0/24" \
-  --env CLIENT_SUBNET_IPV6="fc00:DEAD:BEEF::/112" \
+  --env CLIENT_SUBNET_IPV6="fd00:DEAD:BEEF::/112" \
   cloudycube/strongwan
 ```
-Please replace the FQDN via which the VPN server is reachable from the internet and the subnets from which client IP addresses are assigned.
+Please replace the FQDN via which the VPN server is reachable from the internet and the subnets from which client IP addresses are assigned. In the example above the VPN server will take `10.0.0.1` and `fc00:DEAD:BEEF::1` as its own internal address and assign IPv4 addresses from `10.0.0.2` to `10.0.0.254` and IPv6 addresses from `fc00:DEAD:BEEF::2` to `fc00:DEAD:BEEF::FF` to connecting VPN clients.
 
 ## Environment Variables
 
@@ -32,15 +32,18 @@ Default Value: `false`
 
 ### CLIENT_SUBNET_IPV4
 
-Determines the subnet from which IPv4 addresses are assigned to VPN clients.
+Determines the subnet from which IPv4 addresses are assigned to VPN clients. The subnet should be one of the following or a subnet of one of them to avoid conflicts with global addresses:
+- 10.0.0.0/8
+- 172.16.0.0/12
+- 192.168.0.0/16
 
 Default: `10.0.0.0/24`
 
 ### CLIENT_SUBNET_IPV6
 
-Determines the subnet from which IPv6 addresses are assigned to VPN clients.
+Determines the subnet from which IPv6 addresses are assigned to VPN clients. The subnet should be in the range of randomly assigned *Unique Local Adresses (ULA)* (fd::/8) and follow the blueprint of these ULAs: fd*xx xxxx xxxx yyyy zzzz zzzz zzzz zzzz*, where *x* is a random site id, *y* is a subnet id within the site and *z* is a hosts address within that subnet. This guarantees that the chosen subnet does not conflict with global addresses and makes it very unlikely to conflict with other subnets at your site.
 
-Default: `fc00:DEAD:BEEF::/112`
+Default: `fd00:DEAD:BEEF::/112`
 
 ### DNS_SERVERS
 
