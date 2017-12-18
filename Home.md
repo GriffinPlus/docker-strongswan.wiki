@@ -4,6 +4,9 @@ This is a Docker image deriving from the [base-supervisor](https://github.com/cl
 This image provides the following features:
 - Full Support for IPv4 and IPv6
 - Support for IKEv2 only
+- Authentication methods
+  - IKEv2 certificate authentication
+  - IKEv2 EAP-TLS (certificate authentication)
 - Internal Certificate Authority
   - Automatic and Self-Maintaining (no need to handle cryptographic stuff manually)
   - Creates a self-signed server certificate for StrongSwan
