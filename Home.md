@@ -4,7 +4,7 @@ This is a Docker image deriving from the [base-supervisor](https://github.com/cl
 This image provides the following features:
 - Full Support for IPv4 and IPv6
 - Support for IKEv2 only
-- Authentication methods
+- Authentication Methods
   - IKEv2 certificate authentication
   - IKEv2 EAP-TLS (certificate authentication)
 - Internal Certificate Authority
