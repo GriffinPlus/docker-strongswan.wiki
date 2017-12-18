@@ -1,9 +1,14 @@
 # Usage
 
-In the most simple case the container can be started using default settings:
+Although the container comes with a set of sensible default settings, it is recommended to set some settings explicitly to suit your needs:
 ```
-docker run cloudycube/strongwan
+docker run \
+  --env VPN_HOSTNAMES="vpn.my-domain.com" \
+  --env CLIENT_SUBNET_IPV4="10.0.0.0/24" \
+  --env CLIENT_SUBNET_IPV6="fc00:DEAD:BEEF::/112" \
+  cloudycube/strongwan
 ```
+Please replace the FQDN via which the VPN server is reachable from the internet and the subnets from which client IP addresses are assigned.
 
 ## Environment Variables
 
@@ -35,7 +40,7 @@ Default: `10.0.0.0/24`
 
 Determines the subnet from which IPv6 addresses are assigned to VPN clients.
 
-Default: `fc00:DEAD:BEEF:/112`
+Default: `fc00:DEAD:BEEF::/112`
 
 ### DNS_SERVERS
 
