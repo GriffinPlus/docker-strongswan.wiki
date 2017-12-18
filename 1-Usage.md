@@ -21,7 +21,7 @@ Determines whether VPN clients are allowed to access the internet.
 
 Default Value: `true`
 
-### ALLOW_INTER_CLIENT_COMMUNICATION
+### ALLOW_INTERCLIENT_COMMUNICATION
 
 Determines whether VPN clients are allowed to communicate with each other.
 
@@ -47,7 +47,7 @@ Default: `fd00:DEAD:BEEF::/112`
 
 ### DNS_SERVERS
 
-Determines the DNS servers to forward name resolution requests to, if `USE_DOCKER_DNS` is `false`.
+Determines the DNS servers name resolution requests are forwarded to, if `USE_DOCKER_DNS` is `false`.
 
 Default Value: `8.8.8.8, 8.8.4.4, 2001:4860:4860::8888, 2001:4860:4860::8844` (Google Public DNS)
 
@@ -58,7 +58,9 @@ Determines the verbosity of the *CloudyCube Container Startup System* (see [here
 - 0 => Only errors are logged.
 - 1 => Errors and warnings are logged.
 - 2 => Errors, warnings and notes are logged.
-- 3 => All messages are logged.
+- 3 => All messages (incl. debug) are logged.
+
+Default Value: `2`
 
 ### USE_DOCKER_DNS
 
@@ -80,7 +82,7 @@ Default Value: `true`
 
 ### VPN_HOSTNAMES
 
-Fully qualified hostnames of the VPN server. The internal Certificate Authority will create a server certificate for these hostname telling clients that they are connected to the desired VPN server. Multiple hostnames must be comma-separated.
+Determines the fully qualified hostnames of the VPN server. The internal Certificate Authority will create a server certificate for these hostnames telling clients that they are connected to the desired VPN server. Multiple hostnames must be comma-separated.
 
 Default Value: *hostname of the container*
 
